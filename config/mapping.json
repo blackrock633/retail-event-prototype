@@ -1,0 +1,392 @@
+{
+  "sheet": "Event Planner and Tracker",
+  "sheet_aliases": [
+    "Event Planner",
+    "Event Tracker"
+  ],
+  "header_row": 8,
+  "csv_header_row": "auto",
+  "date_formats": [
+    "%Y-%m-%d",
+    "%m/%d/%Y"
+  ],
+  "decimal": ".",
+  "thousands": ",",
+  "currency": "$",
+  "missing_tokens": [
+    "",
+    "n.a.",
+    "N/A"
+  ],
+  "status_map": {
+    "Completed": "Completed",
+    "Planned": "Planned",
+    "Cancelled": "Cancelled",
+    "Canceled": "Cancelled"
+  },
+  "identity_fields": [
+    "market",
+    "account",
+    "location"
+  ],
+  "fields": [
+    {
+      "key": "event_id",
+      "header": "Event ID",
+      "type": "text",
+      "required": false,
+      "target": "event_id",
+      "meaning": "Synthetic stable key. Preserve a source key or use a reviewed crosswalk.",
+      "aliases": [
+        "Event #"
+      ],
+      "origin": "Prototype"
+    },
+    {
+      "key": "event_date",
+      "header": "Event date",
+      "type": "date",
+      "required": true,
+      "target": "start_date",
+      "meaning": "Assumed equal to From date. Conflicts require review.",
+      "aliases": [
+        "Date of event"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "location",
+      "header": "Location name",
+      "type": "text",
+      "required": true,
+      "target": "stores.location_name",
+      "meaning": "Resolve to a unique store within market and account.",
+      "aliases": [
+        "Store",
+        "Store name",
+        "Location"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "status",
+      "header": "Status",
+      "type": "text",
+      "required": false,
+      "target": "status",
+      "meaning": "Proposed lifecycle. Missing source status stays unresolved.",
+      "aliases": [
+        "Event status"
+      ],
+      "origin": "Prototype"
+    },
+    {
+      "key": "manager",
+      "header": "Regional manager",
+      "type": "text",
+      "required": true,
+      "target": "assignments.manager_id",
+      "meaning": "Display name at event start. Resolve by approved staff key.",
+      "aliases": [
+        "RM",
+        "Regional Manager Name"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "cohost",
+      "header": "Co-host regional manager",
+      "type": "text",
+      "required": false,
+      "target": "cohost_id",
+      "meaning": "Optional second manager. No additional event credit or store rights.",
+      "aliases": [
+        "Co-host RM",
+        "Co Host"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "market",
+      "header": "Market",
+      "type": "text",
+      "required": true,
+      "target": "markets.market_name",
+      "meaning": "Fictional territory.",
+      "aliases": [
+        "Region"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "account",
+      "header": "Account",
+      "type": "text",
+      "required": true,
+      "target": "accounts.account_name",
+      "meaning": "Fictional retail partner.",
+      "aliases": [
+        "Retail account"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "days",
+      "header": "Number of days",
+      "type": "integer",
+      "required": false,
+      "target": "derived",
+      "meaning": "Inclusive end minus start plus one.",
+      "aliases": [
+        "Days",
+        "# Days"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "from_date",
+      "header": "From date",
+      "type": "date",
+      "required": false,
+      "target": "start_date",
+      "meaning": "First calendar day.",
+      "aliases": [
+        "Start date",
+        "From"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "to_date",
+      "header": "To date",
+      "type": "date",
+      "required": false,
+      "target": "end_date",
+      "meaning": "Last calendar day, inclusive.",
+      "aliases": [
+        "End date",
+        "To"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "event_type",
+      "header": "Event type",
+      "type": "text",
+      "required": false,
+      "target": "event_type",
+      "meaning": "Six assumed formats.",
+      "aliases": [
+        "Type of event"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "pop_up",
+      "header": "Pop-up",
+      "type": "text",
+      "required": false,
+      "target": "pop_up",
+      "meaning": "Yes or No. Independent of format.",
+      "aliases": [
+        "Pop-up indicator",
+        "Pop up"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "occasion",
+      "header": "New or anniversary",
+      "type": "text",
+      "required": false,
+      "target": "occasion",
+      "meaning": "New, Anniversary or Returning. Confirm encoding.",
+      "aliases": [
+        "New or anniversary event indicator",
+        "New/Anniversary"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "campaign",
+      "header": "Focus or campaign",
+      "type": "text",
+      "required": false,
+      "target": "campaign",
+      "meaning": "Quarter-specific synthetic campaign.",
+      "aliases": [
+        "Focus",
+        "Campaign",
+        "Focus/Campaign"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "evite",
+      "header": "Evite creation status",
+      "type": "text",
+      "required": false,
+      "target": "evite_status",
+      "meaning": "Provisional invitation workflow.",
+      "aliases": [
+        "Evite",
+        "Evite created"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "goal",
+      "header": "Event revenue goal",
+      "type": "usd",
+      "required": true,
+      "target": "target_commitments.amount_cents",
+      "meaning": "Latest approved amount. Imported goals remain unverified snapshots.",
+      "aliases": [
+        "Goal",
+        "Event goal",
+        "Revenue target"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "budget",
+      "header": "Projected budget",
+      "type": "usd",
+      "required": false,
+      "target": "projected_budget_cents",
+      "meaning": "Planned gross event spend.",
+      "aliases": [
+        "Planned budget"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "actual_budget",
+      "header": "Actual budget",
+      "type": "usd",
+      "required": false,
+      "target": "revenue_submissions.actual_budget_cents",
+      "meaning": "Gross spend on last submission.",
+      "aliases": [
+        "Actual spend"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "retailer",
+      "header": "Actual retailer",
+      "type": "usd",
+      "required": false,
+      "target": "revenue_submissions.retailer_cents",
+      "meaning": "Assumed partner contribution included in spend. Confirm whether currency or text.",
+      "aliases": [
+        "Retailer actual"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "revenue",
+      "header": "Actual event revenue",
+      "type": "usd",
+      "required": false,
+      "target": "revenue_submissions.revenue_cents",
+      "meaning": "Latest reported event sales. Zero is a filed result. Blank means unavailable.",
+      "aliases": [
+        "Actual event revenue in dollars",
+        "Actual event revenue ($)",
+        "Event revenue",
+        "Actual revenue"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "pct_goal",
+      "header": "% of goal reached",
+      "type": "rate",
+      "required": false,
+      "target": "derived",
+      "meaning": "Actual event revenue divided by effective goal. Undefined if either is missing or goal is zero.",
+      "aliases": [
+        "Percentage of goal reached",
+        "% to goal"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "weekly_sales",
+      "header": "Actual weekly sales",
+      "type": "usd",
+      "required": false,
+      "target": "store_week_sales.sales_cents",
+      "meaning": "Entire store for Monday week of start. Repeated across filed events. Count once per store and week.",
+      "aliases": [
+        "Weekly sales"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "notes",
+      "header": "Notes",
+      "type": "text",
+      "required": false,
+      "target": "notes",
+      "meaning": "Optional plain text.",
+      "aliases": [
+        "Comments"
+      ],
+      "origin": "Brief"
+    },
+    {
+      "key": "store_id",
+      "header": "Store ID",
+      "type": "text",
+      "required": false,
+      "target": "store_id",
+      "meaning": "Synthetic canonical location identifier.",
+      "aliases": [
+        "Store code"
+      ],
+      "origin": "Prototype"
+    },
+    {
+      "key": "result",
+      "header": "Result",
+      "type": "text",
+      "required": false,
+      "target": "derived",
+      "meaning": "Filed, Missing or n.a. according to status and revenue.",
+      "aliases": [],
+      "origin": "Prototype"
+    },
+    {
+      "key": "week_start",
+      "header": "Week of",
+      "type": "date",
+      "required": false,
+      "target": "derived",
+      "meaning": "Monday of start week.",
+      "aliases": [],
+      "origin": "Prototype"
+    },
+    {
+      "key": "in_fall",
+      "header": "Fall event",
+      "type": "text",
+      "required": false,
+      "target": "derived",
+      "meaning": "Completed start inside inclusive controls.",
+      "aliases": [],
+      "origin": "Prototype"
+    },
+    {
+      "key": "sales_share",
+      "header": "Fall sales allocation",
+      "type": "allocation",
+      "required": false,
+      "target": "derived",
+      "meaning": "One equal share of store-week sales per filed fall event in that store-week. Sum without rounding.",
+      "aliases": [],
+      "origin": "Prototype"
+    }
+  ]
+}

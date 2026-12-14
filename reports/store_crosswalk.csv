@@ -1,0 +1,301 @@
+market,account,location,store_id
+North Coast,Dove & Rye,Aster Park,S001
+North Coast,Gildmere,Daylily Pavilion,S002
+North Coast,Cove Atelier,Quince Terrace,S003
+North Coast,Halo & Reed,Glassleaf Landing,S004
+North Coast,Bellemar Hall,Juniper Village,S005
+Cedar Valley,Bellemar Hall,Rosewood Court,S006
+Cedar Valley,Bellemar Hall,Indigo Quay,S007
+Cedar Valley,Bellemar Hall,Pennant Gardens,S008
+Cedar Valley,Elmcrest House,Waverly Square,S009
+Cedar Valley,Bellemar Hall,Juniper Promenade,S010
+Lake District,Gildmere,Zephyr Point,S011
+Lake District,Cove Atelier,Fairwind Village,S012
+Lake District,Halo & Reed,Kingsmere Point,S013
+Lake District,Fable Row,Verdant Walk,S014
+Lake District,Elmcrest House,Waverly Gallery,S015
+Pine Ridge,Bellemar Hall,Laurel Park,S016
+Pine Ridge,Cove Atelier,Umber Plaza,S017
+Pine Ridge,Halo & Reed,Umber Quay,S018
+Pine Ridge,Elmcrest House,Daylily Gardens,S019
+Pine Ridge,Gildmere,Eastmere Crossing,S020
+South Shore,Arden & Quill,Kingsmere Centre,S021
+South Shore,Bellemar Hall,Northwind Plaza,S022
+South Shore,Bellemar Hall,Bellwether Commons,S023
+South Shore,Elmcrest House,Alderglen Centre,S024
+South Shore,Cove Atelier,Bracken Square,S025
+North Coast,Fable Row,Silverleaf Commons,S026
+North Coast,Halo & Reed,Kingsmere Gardens,S027
+North Coast,Bellemar Hall,Umber Row,S028
+North Coast,Gildmere,Bellwether Terrace,S029
+North Coast,Cove Atelier,Evermere Crossing,S030
+Cedar Valley,Cove Atelier,Bracken Landing,S031
+Cedar Valley,Fable Row,Yew Village,S032
+Cedar Valley,Dove & Rye,Bellwether Centre,S033
+Cedar Valley,Arden & Quill,Pennant Point,S034
+Cedar Valley,Elmcrest House,Bracken Village,S035
+Lake District,Arden & Quill,Northwind Walk,S036
+Lake District,Elmcrest House,Laurel Point,S037
+Lake District,Gildmere,Laurel Plaza,S038
+Lake District,Gildmere,Opal Walk,S039
+Lake District,Cove Atelier,Verdant Heights,S040
+Pine Ridge,Halo & Reed,Waverly Point,S041
+Pine Ridge,Cove Atelier,Moonstone Landing,S042
+Pine Ridge,Bellemar Hall,Daylily Gallery,S043
+Pine Ridge,Halo & Reed,Indigo Park,S044
+Pine Ridge,Fable Row,Quince Landing,S045
+South Shore,Elmcrest House,Zephyr Walk,S046
+South Shore,Cove Atelier,Juniper Landing,S047
+South Shore,Gildmere,Pennant Quay,S048
+South Shore,Gildmere,Bellwether Gallery,S049
+South Shore,Gildmere,Hazel Row,S050
+North Coast,Gildmere,Hazel Village,S051
+North Coast,Dove & Rye,Thornbury Square,S052
+North Coast,Dove & Rye,Waverly Crossing,S053
+North Coast,Arden & Quill,Indigo Square,S054
+North Coast,Gildmere,Kingsmere Crossing,S055
+Cedar Valley,Bellemar Hall,Aster Arcade,S056
+Cedar Valley,Fable Row,Alderglen Point,S057
+Cedar Valley,Halo & Reed,Opal Square,S058
+Cedar Valley,Cove Atelier,Hazel Walk,S059
+Cedar Valley,Cove Atelier,Quince Park,S060
+Lake District,Dove & Rye,Thornbury Arcade,S061
+Lake District,Bellemar Hall,Opal Court,S062
+Lake District,Dove & Rye,Laurel Terrace,S063
+Lake District,Arden & Quill,Eastmere Park,S064
+Lake District,Arden & Quill,Indigo Pavilion,S065
+Pine Ridge,Cove Atelier,Quince Plaza,S066
+Pine Ridge,Elmcrest House,Rosewood Crossing,S067
+Pine Ridge,Fable Row,Opal Terrace,S068
+Pine Ridge,Halo & Reed,Thornbury Centre,S069
+Pine Ridge,Bellemar Hall,Indigo Heights,S070
+South Shore,Elmcrest House,Opal Park,S071
+South Shore,Gildmere,Zephyr Quay,S072
+South Shore,Halo & Reed,Opal Centre,S073
+South Shore,Dove & Rye,Moonstone Promenade,S074
+South Shore,Elmcrest House,Clarion Heights,S075
+North Coast,Elmcrest House,Silverleaf Crossing,S076
+North Coast,Halo & Reed,Silverleaf Plaza,S077
+North Coast,Bellemar Hall,Daylily Landing,S078
+North Coast,Halo & Reed,Bellwether Pavilion,S079
+North Coast,Arden & Quill,Aster Promenade,S080
+Cedar Valley,Bellemar Hall,Indigo Gallery,S081
+Cedar Valley,Arden & Quill,Verdant Promenade,S082
+Cedar Valley,Gildmere,Bellwether Park,S083
+Cedar Valley,Elmcrest House,Kingsmere Gallery,S084
+Cedar Valley,Bellemar Hall,Fairwind Court,S085
+Lake District,Gildmere,Pennant Gallery,S086
+Lake District,Cove Atelier,Clarion Commons,S087
+Lake District,Arden & Quill,Alderglen Walk,S088
+Lake District,Arden & Quill,Evermere Park,S089
+Lake District,Elmcrest House,Zephyr Plaza,S090
+Pine Ridge,Gildmere,Glassleaf Arcade,S091
+Pine Ridge,Cove Atelier,Zephyr Terrace,S092
+Pine Ridge,Cove Atelier,Zephyr Gallery,S093
+Pine Ridge,Arden & Quill,Aster Landing,S094
+Pine Ridge,Gildmere,Rosewood Walk,S095
+South Shore,Fable Row,Northwind Pavilion,S096
+South Shore,Bellemar Hall,Pennant Crossing,S097
+South Shore,Bellemar Hall,Hazel Park,S098
+South Shore,Gildmere,Eastmere Quay,S099
+South Shore,Dove & Rye,Moonstone Point,S100
+North Coast,Halo & Reed,Rosewood Gardens,S101
+North Coast,Bellemar Hall,Quince Centre,S102
+North Coast,Dove & Rye,Quince Promenade,S103
+North Coast,Bellemar Hall,Umber Terrace,S104
+North Coast,Dove & Rye,Northwind Crossing,S105
+Cedar Valley,Elmcrest House,Bellwether Gardens,S106
+Cedar Valley,Arden & Quill,Moonstone Gallery,S107
+Cedar Valley,Elmcrest House,Pennant Park,S108
+Cedar Valley,Arden & Quill,Alderglen Gallery,S109
+Cedar Valley,Elmcrest House,Driftwood Arcade,S110
+Lake District,Arden & Quill,Hazel Centre,S111
+Lake District,Arden & Quill,Thornbury Plaza,S112
+Lake District,Arden & Quill,Northwind Gallery,S113
+Lake District,Elmcrest House,Evermere Gardens,S114
+Lake District,Gildmere,Northwind Park,S115
+Pine Ridge,Gildmere,Alderglen Terrace,S116
+Pine Ridge,Cove Atelier,Umber Heights,S117
+Pine Ridge,Elmcrest House,Yew Plaza,S118
+Pine Ridge,Arden & Quill,Kingsmere Row,S119
+Pine Ridge,Elmcrest House,Verdant Square,S120
+South Shore,Elmcrest House,Daylily Village,S121
+South Shore,Elmcrest House,Umber Promenade,S122
+South Shore,Cove Atelier,Clarion Plaza,S123
+South Shore,Arden & Quill,Thornbury Commons,S124
+South Shore,Gildmere,Cobalt Landing,S125
+North Coast,Bellemar Hall,Pennant Plaza,S126
+North Coast,Elmcrest House,Daylily Plaza,S127
+North Coast,Elmcrest House,Eastmere Walk,S128
+North Coast,Arden & Quill,Alderglen Landing,S129
+North Coast,Arden & Quill,Alderglen Park,S130
+Cedar Valley,Cove Atelier,Indigo Walk,S131
+Cedar Valley,Dove & Rye,Hazel Gallery,S132
+Cedar Valley,Elmcrest House,Verdant Village,S133
+Cedar Valley,Arden & Quill,Northwind Court,S134
+Cedar Valley,Halo & Reed,Quince Heights,S135
+Lake District,Gildmere,Pennant Landing,S136
+Lake District,Dove & Rye,Indigo Crossing,S137
+Lake District,Dove & Rye,Zephyr Arcade,S138
+Lake District,Cove Atelier,Umber Park,S139
+Lake District,Bellemar Hall,Fairwind Gardens,S140
+Pine Ridge,Halo & Reed,Hazel Gardens,S141
+Pine Ridge,Arden & Quill,Waverly Pavilion,S142
+Pine Ridge,Fable Row,Alderglen Gardens,S143
+Pine Ridge,Fable Row,Bracken Row,S144
+Pine Ridge,Elmcrest House,Opal Gardens,S145
+South Shore,Gildmere,Eastmere Plaza,S146
+South Shore,Fable Row,Umber Walk,S147
+South Shore,Arden & Quill,Umber Gardens,S148
+South Shore,Gildmere,Laurel Walk,S149
+South Shore,Halo & Reed,Moonstone Square,S150
+North Coast,Arden & Quill,Eastmere Row,S151
+North Coast,Elmcrest House,Silverleaf Pavilion,S152
+North Coast,Fable Row,Hazel Plaza,S153
+North Coast,Fable Row,Alderglen Commons,S154
+North Coast,Cove Atelier,Glassleaf Point,S155
+Cedar Valley,Arden & Quill,Indigo Gardens,S156
+Cedar Valley,Gildmere,Driftwood Point,S157
+Cedar Valley,Fable Row,Clarion Arcade,S158
+Cedar Valley,Bellemar Hall,Moonstone Court,S159
+Cedar Valley,Halo & Reed,Clarion Promenade,S160
+Lake District,Gildmere,Evermere Walk,S161
+Lake District,Elmcrest House,Rosewood Point,S162
+Lake District,Halo & Reed,Glassleaf Row,S163
+Lake District,Halo & Reed,Cobalt Gardens,S164
+Lake District,Arden & Quill,Silverleaf Walk,S165
+Pine Ridge,Bellemar Hall,Silverleaf Landing,S166
+Pine Ridge,Fable Row,Juniper Plaza,S167
+Pine Ridge,Dove & Rye,Umber Commons,S168
+Pine Ridge,Dove & Rye,Kingsmere Plaza,S169
+Pine Ridge,Arden & Quill,Bracken Quay,S170
+South Shore,Elmcrest House,Thornbury Walk,S171
+South Shore,Fable Row,Aster Commons,S172
+South Shore,Halo & Reed,Indigo Row,S173
+South Shore,Halo & Reed,Zephyr Heights,S174
+South Shore,Halo & Reed,Fairwind Walk,S175
+North Coast,Halo & Reed,Waverly Plaza,S176
+North Coast,Bellemar Hall,Juniper Arcade,S177
+North Coast,Elmcrest House,Northwind Landing,S178
+North Coast,Arden & Quill,Juniper Quay,S179
+North Coast,Gildmere,Umber Village,S180
+Cedar Valley,Gildmere,Bellwether Promenade,S181
+Cedar Valley,Gildmere,Waverly Walk,S182
+Cedar Valley,Fable Row,Yew Row,S183
+Cedar Valley,Bellemar Hall,Verdant Gardens,S184
+Cedar Valley,Elmcrest House,Rosewood Arcade,S185
+Lake District,Bellemar Hall,Verdant Crossing,S186
+Lake District,Dove & Rye,Yew Square,S187
+Lake District,Bellemar Hall,Bellwether Point,S188
+Lake District,Fable Row,Thornbury Pavilion,S189
+Lake District,Dove & Rye,Thornbury Park,S190
+Pine Ridge,Cove Atelier,Silverleaf Village,S191
+Pine Ridge,Cove Atelier,Kingsmere Walk,S192
+Pine Ridge,Gildmere,Rosewood Terrace,S193
+Pine Ridge,Bellemar Hall,Opal Row,S194
+Pine Ridge,Bellemar Hall,Clarion Gardens,S195
+South Shore,Bellemar Hall,Clarion Village,S196
+South Shore,Fable Row,Eastmere Pavilion,S197
+South Shore,Dove & Rye,Aster Walk,S198
+South Shore,Dove & Rye,Yew Arcade,S199
+South Shore,Cove Atelier,Bracken Pavilion,S200
+North Coast,Fable Row,Northwind Quay,S201
+North Coast,Halo & Reed,Laurel Crossing,S202
+North Coast,Dove & Rye,Hazel Point,S203
+North Coast,Gildmere,Indigo Court,S204
+North Coast,Fable Row,Aster Quay,S205
+Cedar Valley,Elmcrest House,Cobalt Square,S206
+Cedar Valley,Gildmere,Zephyr Crossing,S207
+Cedar Valley,Dove & Rye,Laurel Quay,S208
+Cedar Valley,Bellemar Hall,Quince Arcade,S209
+Cedar Valley,Bellemar Hall,Moonstone Village,S210
+Lake District,Halo & Reed,Moonstone Terrace,S211
+Lake District,Dove & Rye,Verdant Gallery,S212
+Lake District,Fable Row,Zephyr Commons,S213
+Lake District,Cove Atelier,Verdant Row,S214
+Lake District,Cove Atelier,Laurel Commons,S215
+Pine Ridge,Fable Row,Bracken Court,S216
+Pine Ridge,Elmcrest House,Kingsmere Village,S217
+Pine Ridge,Dove & Rye,Cobalt Park,S218
+Pine Ridge,Halo & Reed,Opal Gallery,S219
+Pine Ridge,Dove & Rye,Daylily Point,S220
+South Shore,Gildmere,Aster Terrace,S221
+South Shore,Fable Row,Kingsmere Commons,S222
+South Shore,Gildmere,Thornbury Gardens,S223
+South Shore,Fable Row,Quince Walk,S224
+South Shore,Fable Row,Pennant Centre,S225
+North Coast,Gildmere,Kingsmere Heights,S226
+North Coast,Gildmere,Driftwood Walk,S227
+North Coast,Dove & Rye,Yew Centre,S228
+North Coast,Cove Atelier,Glassleaf Park,S229
+North Coast,Fable Row,Quince Point,S230
+Cedar Valley,Cove Atelier,Quince Square,S231
+Cedar Valley,Halo & Reed,Opal Landing,S232
+Cedar Valley,Cove Atelier,Alderglen Quay,S233
+Cedar Valley,Bellemar Hall,Thornbury Promenade,S234
+Cedar Valley,Elmcrest House,Waverly Park,S235
+Lake District,Fable Row,Glassleaf Square,S236
+Lake District,Elmcrest House,Thornbury Gallery,S237
+Lake District,Bellemar Hall,Juniper Gardens,S238
+Lake District,Gildmere,Bracken Commons,S239
+Lake District,Cove Atelier,Clarion Row,S240
+Pine Ridge,Dove & Rye,Thornbury Court,S241
+Pine Ridge,Bellemar Hall,Northwind Centre,S242
+Pine Ridge,Cove Atelier,Kingsmere Park,S243
+Pine Ridge,Elmcrest House,Daylily Crossing,S244
+Pine Ridge,Bellemar Hall,Alderglen Crossing,S245
+South Shore,Dove & Rye,Clarion Gallery,S246
+South Shore,Arden & Quill,Fairwind Promenade,S247
+South Shore,Elmcrest House,Laurel Centre,S248
+South Shore,Cove Atelier,Aster Plaza,S249
+South Shore,Bellemar Hall,Hazel Terrace,S250
+North Coast,Arden & Quill,Moonstone Park,S251
+North Coast,Dove & Rye,Bracken Gardens,S252
+North Coast,Gildmere,Quince Pavilion,S253
+North Coast,Dove & Rye,Zephyr Centre,S254
+North Coast,Dove & Rye,Fairwind Heights,S255
+Cedar Valley,Cove Atelier,Rosewood Row,S256
+Cedar Valley,Bellemar Hall,Zephyr Gardens,S257
+Cedar Valley,Halo & Reed,Bellwether Walk,S258
+Cedar Valley,Fable Row,Fairwind Row,S259
+Cedar Valley,Dove & Rye,Opal Pavilion,S260
+Lake District,Halo & Reed,Quince Court,S261
+Lake District,Halo & Reed,Driftwood Promenade,S262
+Lake District,Bellemar Hall,Waverly Row,S263
+Lake District,Arden & Quill,Quince Quay,S264
+Lake District,Dove & Rye,Umber Landing,S265
+Pine Ridge,Cove Atelier,Eastmere Heights,S266
+Pine Ridge,Elmcrest House,Zephyr Park,S267
+Pine Ridge,Cove Atelier,Kingsmere Quay,S268
+Pine Ridge,Cove Atelier,Zephyr Court,S269
+Pine Ridge,Cove Atelier,Laurel Pavilion,S270
+South Shore,Gildmere,Opal Quay,S271
+South Shore,Fable Row,Laurel Gardens,S272
+South Shore,Halo & Reed,Thornbury Quay,S273
+South Shore,Bellemar Hall,Bracken Point,S274
+South Shore,Dove & Rye,Eastmere Commons,S275
+North Coast,Gildmere,Driftwood Landing,S276
+North Coast,Halo & Reed,Driftwood Terrace,S277
+North Coast,Arden & Quill,Aster Point,S278
+North Coast,Cove Atelier,Thornbury Landing,S279
+North Coast,Halo & Reed,Silverleaf Court,S280
+Cedar Valley,Arden & Quill,Alderglen Heights,S281
+Cedar Valley,Halo & Reed,Thornbury Village,S282
+Cedar Valley,Bellemar Hall,Fairwind Park,S283
+Cedar Valley,Cove Atelier,Evermere Village,S284
+Cedar Valley,Bellemar Hall,Rosewood Centre,S285
+Lake District,Elmcrest House,Pennant Arcade,S286
+Lake District,Dove & Rye,Fairwind Landing,S287
+Lake District,Dove & Rye,Aster Heights,S288
+Lake District,Elmcrest House,Zephyr Row,S289
+Lake District,Cove Atelier,Clarion Square,S290
+Pine Ridge,Cove Atelier,Thornbury Point,S291
+Pine Ridge,Dove & Rye,Bellwether Landing,S292
+Pine Ridge,Dove & Rye,Silverleaf Terrace,S293
+Pine Ridge,Fable Row,Eastmere Arcade,S294
+Pine Ridge,Arden & Quill,Silverleaf Heights,S295
+South Shore,Halo & Reed,Opal Arcade,S296
+South Shore,Bellemar Hall,Driftwood Quay,S297
+South Shore,Dove & Rye,Rosewood Quay,S298
+South Shore,Cove Atelier,Bracken Gallery,S299
+South Shore,Dove & Rye,Yew Quay,S300

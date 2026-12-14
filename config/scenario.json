@@ -1,0 +1,72 @@
+{
+  "seed": 20261213,
+  "year": 2026,
+  "as_of": "2026-12-13",
+  "fall_start": "2026-09-01",
+  "fall_end": "2026-11-30",
+  "transfer_date": "2026-07-01",
+  "stores_per_manager": 12,
+  "transfers": 10,
+  "events_per_store": [
+    4,
+    7
+  ],
+  "cancel_probability": 0.065,
+  "missing_probability": 0.047,
+  "amendment_probability": 0.085,
+  "late_after_days": 3,
+  "markets": [
+    "North Coast",
+    "Cedar Valley",
+    "Lake District",
+    "Pine Ridge",
+    "South Shore"
+  ],
+  "accounts": [
+    "Arden & Quill",
+    "Bellemar Hall",
+    "Cove Atelier",
+    "Dove & Rye",
+    "Elmcrest House",
+    "Fable Row",
+    "Gildmere",
+    "Halo & Reed"
+  ],
+  "event_types": {
+    "Client evening": 7900,
+    "Beauty workshop": 4500,
+    "Fragrance preview": 6700,
+    "Private appointments": 3900,
+    "Collection launch": 11200,
+    "Discovery bar": 3600
+  },
+  "campaigns": [
+    [
+      "Winter radiance",
+      "Fragrance wardrobe",
+      "New season edit"
+    ],
+    [
+      "Spring botanicals",
+      "The silk collection",
+      "Sunlit skin"
+    ],
+    [
+      "Coastal notes",
+      "The travel edit",
+      "Amber evenings"
+    ],
+    [
+      "Velvet nights",
+      "Winter gifting",
+      "Celebration collection"
+    ]
+  ],
+  "evite_statuses": [
+    "Not started",
+    "In progress",
+    "Sent",
+    "Not required",
+    "Cancelled"
+  ]
+}

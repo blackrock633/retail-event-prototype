@@ -1,0 +1,37 @@
+test_ambiguous_crosswalk (test_model.ImportMapping.test_ambiguous_crosswalk) ... ok
+test_conflicting_headers (test_model.ImportMapping.test_conflicting_headers) ... ok
+test_duplicate_and_missing_rows (test_model.ImportMapping.test_duplicate_and_missing_rows) ... ok
+test_header_aliases_and_types (test_model.ImportMapping.test_header_aliases_and_types) ... ok
+test_machine_csv_roundtrip (test_model.ImportMapping.test_machine_csv_roundtrip) ... ok
+test_retailer_can_be_remapped_as_text (test_model.ImportMapping.test_retailer_can_be_remapped_as_text) ... ok
+test_amendment_approval_and_immutability (test_model.Model.test_amendment_approval_and_immutability) ... ok
+test_boundary_and_deduplication (test_model.Model.test_boundary_and_deduplication) ... ok
+test_deterministic_rebuild_and_seed (test_model.Model.test_deterministic_rebuild_and_seed) ... ok
+test_invalid_date_and_offsets_rejected (test_model.Model.test_invalid_date_and_offsets_rejected) ... ok
+test_replayed_unapproved_and_late_requests (test_model.Model.test_replayed_unapproved_and_late_requests) ... ok
+test_revenue_examples (test_model.Model.test_revenue_examples) ... ok
+test_review_benchmarks_and_denials (test_model.Model.test_review_benchmarks_and_denials) ... ok
+test_schema_and_dimension_counts (test_model.Model.test_schema_and_dimension_counts) ... ok
+test_scope_reassignment_and_cohost (test_model.Model.test_scope_reassignment_and_cohost) ... ok
+test_sql_csv_and_reports_agree (test_model.Model.test_sql_csv_and_reports_agree) ... ok
+test_wrong_row_and_field_cannot_change (test_model.Model.test_wrong_row_and_field_cannot_change) ... ok
+test_all_store_aggregates (test_workbook.Workbook.test_all_store_aggregates) ... ok
+test_all_week_aggregates (test_workbook.Workbook.test_all_week_aggregates) ... ok
+test_each_event (test_workbook.Workbook.test_each_event) ... ok
+test_staging_roundtrip (test_workbook.Workbook.test_staging_roundtrip) ... ok
+test_workbook_structure_and_formulas (test_workbook.Workbook.test_workbook_structure_and_formulas) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 1.216s
+
+OK
+
+Recalculation on a copy in the spreadsheet runtime
+increase PASS 3873626.4000000013 11770723.430000002 66
+blank PASS 3862488.490000001 11759585.520000001 67
+zero PASS 3862488.490000001 11759585.520000001 66
+restore PASS 3873526.4000000013 11770623.430000002 66
+status PASS
+inclusive fall dates PASS
+
+Export checks passed for fonts, print layout, formulas, and worksheet order.

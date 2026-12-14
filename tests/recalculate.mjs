@@ -1,0 +1,45 @@
+// In-memory perturbations of the serialized workbook. No edits are saved.
+import { createRequire } from 'node:module';
+import { pathToFileURL } from 'node:url';
+const resolveRuntime=createRequire(import.meta.url);
+const { FileBlob, SpreadsheetFile }=await import(pathToFileURL(resolveRuntime.resolve('@oai/artifact-tool')).href);
+import fs from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+import assert from 'node:assert/strict';
+const dir=path.resolve(process.argv[2]||fileURLToPath(new URL('../',import.meta.url)));
+const probes=JSON.parse(await fs.readFile(path.join(dir,'reports/scenarios.json'),'utf8'));
+const b=await SpreadsheetFile.importXlsx(await FileBlob.load(path.join(dir,'legacy/Retail_Events.xlsx')));
+const [p,f,w]=['Event Planner and Tracker','Fall Recap','Weekly Results'].map(s=>b.worksheets.getItem(s));
+const val=(s,a)=>s.getRange(a).values[0][0];
+const set=(s,a,x)=>{s.getRange(a).values=[[x]];b.recalculate()};
+const near=(s,a,x)=>{const y=val(s,a);assert.ok(Number.isFinite(y)&&Math.abs(y-x)<.000001,a+': '+String(y)+' vs '+x)};
+b.recalculate();
+const row=p.getUsedRange().values.findIndex(r=>r.includes(probes['authorized decrease']));
+const i=p.getRange('B9:B'+(Number(val(p,'C5'))+8)).values.findIndex(r=>r[0]===probes['authorized decrease'])+9;
+assert(i>=9&&row>=0);
+const v=val(p,'V'+i), g=val(p,'R'+i);
+const fixed=val(w,'G8'), rev=val(w,'H8'), fall=val(f,'J8'), filed=val(f,'G8'), missing=val(w,'F8');
+for(const [x,label] of [[v+100,'increase'],[null,'blank'],[0,'zero'],[v,'restore']]){
+  set(p,'V'+i,x);
+  near(w,'G8',fixed);near(w,'H8',rev-v+(x??0));near(f,'J8',fall-v+(x??0));
+  near(f,'G8',filed-(x===null?1:0));near(w,'F8',missing+(x===null?1:0));
+  assert.equal(val(p,'AA'+i),x===null?'Missing':'Filed');
+  if(x===null)assert.equal(val(p,'W'+i),'n.a.');
+  else near(p,'W'+i,x/g);
+  for(const a of ['D5','F5','H5'])near(w,a,0);
+  console.log(label,'PASS',val(f,'J8'),val(w,'H8'),val(w,'F8'));
+}
+const count=val(f,'E8');
+set(p,'E'+i,'Cancelled');
+near(f,'E8',count-1);near(w,'G8',fixed-g);near(f,'J8',fall-v);
+set(p,'E'+i,'Completed');near(f,'E8',count); near(w,'H8',rev);
+console.log('status PASS');
+const start=val(f,'C5');
+const serial=start instanceof Date?start.getTime()/86400000+25569:start;
+assert(Number.isFinite(serial));
+set(f,'C5',serial+1);
+assert(val(f,'E8')<count); near(w,'D5',0);near(w,'H5',0);near(w,'F5',0);near(w,'H8',rev);
+set(f,'C5',start);
+near(f,'E8',count);near(f,'J8',fall);
+console.log('inclusive fall dates PASS');

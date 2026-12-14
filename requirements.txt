@@ -1,0 +1,2 @@
+# Typed XLSX ingestion and validation only. The data generator uses the standard library.
+openpyxl==3.1.5

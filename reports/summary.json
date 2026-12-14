@@ -1,0 +1,53 @@
+{
+  "seed": 20261213,
+  "as_of": "2026-12-13",
+  "stores": 300,
+  "users": 40,
+  "managers": 25,
+  "events": 1660,
+  "status": {
+    "Completed": 1469,
+    "Planned": 88,
+    "Cancelled": 103
+  },
+  "cohosted": 294,
+  "multi_day": 436,
+  "transfers": 10,
+  "exceeded": 726,
+  "missed": 676,
+  "met_exactly": 1,
+  "amendments": 145,
+  "corrections": 37,
+  "denied": {
+    "target locked": 1,
+    "outside assignment": 2,
+    "row mismatch": 1,
+    "field not editable": 1
+  },
+  "late_latest": 216,
+  "year": {
+    "completed": 1469,
+    "filed": 1403,
+    "missing": 66,
+    "original_cents": 1202230000,
+    "goal_cents": 1205850000,
+    "revenue_cents": 1177062343,
+    "matched_goal_cents": 1152520000,
+    "weighted": 1.0212945050845104,
+    "mean_attainment": 1.0158415651028492,
+    "store_week_sales_cents": 8712050697
+  },
+  "fall": {
+    "completed": 482,
+    "filed": 462,
+    "missing": 20,
+    "original_cents": 395780000,
+    "goal_cents": 396680000,
+    "revenue_cents": 387352640,
+    "matched_goal_cents": 379610000,
+    "weighted": 1.0203963014672954,
+    "mean_attainment": 1.0099436678416143,
+    "store_week_sales_cents": 2882743994
+  },
+  "fall_fraction": 0.3281143635125936
+}
